@@ -40,4 +40,4 @@ To transform employee data into meaningful insights that can support HR decision
 
 ## Dashboard Preview
 
-![Workforce Insights Dashboard](Workforce_Insights_Dashboard.png)
+![Workforce Insights Dashboard](Workforce_Insights_Dashboard.png.png)
