@@ -37,3 +37,7 @@ Workforce Insights is an HR analytics project focused on analysing employee data
 
 ## Project Objective
 To transform employee data into meaningful insights that can support HR decision-making.
+
+## Dashboard Preview
+
+![Workforce Insights Dashboard](Workforce_Insights_Dashboard.png)
